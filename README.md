@@ -1,4 +1,5 @@
-![Uploading Screenshot 2026-12-28 165649.png…]()
+<img width="1902" height="971" alt="Screenshot 2026-12-28 165649" src="https://github.com/user-attachments/assets/968e71c2-8ca0-468c-b2d5-fca7ea094486" />
+
 # OmniPlay Cloud Computing Ecosystem (Monorepo)
 
 A high-performance cloud gaming launcher and node infrastructure management platform.
